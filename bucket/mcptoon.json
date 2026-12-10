@@ -1,12 +1,12 @@
 {
-    "version": "0.8.48",
+    "version": "0.8.51",
     "description": "Zero-dependency MCP gateway CLI that keeps tool and skill schemas out of your context window.",
     "homepage": "https://github.com/activeing123/mcptoon",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/activeing123/mcptoon/releases/download/v0.8.48/mcptoon-0.8.48-win-x64.zip",
-            "hash": "4db35926d1bd69dd0e03a24e5fdb5c802a97f1193e82823cf137fdec10a411d2"
+            "url": "https://github.com/activeing123/mcptoon/releases/download/v0.8.51/mcptoon-0.8.51-win-x64.zip",
+            "hash": "bdbf3828c5bb6e06932c6fc19cf71cc91dfc4e4296f148bc30273ff2d742bf37"
         }
     },
     "bin": [
